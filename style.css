@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  background-color: rgb(248, 238, 224);
+  display: flex;
+  padding: 2rem 5rem;
+  gap: 1.5rem;
+}
+
+.main {
+  flex: 1;
+}
+
+.side {
+  width: 270px;
+  background-color: #fff;
+  padding: 1rem;
+  box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  height: fit-content;
+}
+
+.side > h3 {
+  color: rgb(248, 129, 17);
+  margin-bottom: 8px;
+}
+
+.items {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.item > p {
+  font-size: medium;
+  font-weight: 550;
+  margin-bottom: 6px;
+}
+
+.quantity {
+  color: rgb(248, 129, 17);
+  margin-right: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.old-price {
+  color: #121212;
+  opacity: 50%;
+  text-decoration: line-through;
+  margin-right: 8px;
+}
+
+.New-price {
+  font-weight: 600;
+}
+
+span {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.subtotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.subtotal > P {
+  font-size: 14px;
+}
+
+.subtotal > h4 {
+  font-size: 22px;
+}
+
+.cancel {
+  border: 1px solid #121212;
+  border-radius: 100%;
+  padding: 4px;
+  align-content: center;
+  height: 20%;
+}
+
+.cancel > P {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.confrim {
+  width: 100%;
+  border-radius: 32px;
+  padding: 10px 14px;
+  border: transparent;
+  color: #fff;
+  font-weight: 600;
+  background-color: rgb(248, 129, 17);
+}
+
+.flow1 {
+  display: flex;
+  width: 90%;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.default-img {
+  width: 250px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.default-img > img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.active-img {
+  width: 250px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.active-img > img {
+  width: 100%;
+  border-radius: 4px;
+  border: 2px solid rgb(248, 129, 17);
+}
+
+.inactive {
+  position: absolute;
+  bottom: -9%;
+  left: 32%;
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1px solid rgb(248, 129, 17);
+  cursor: pointer;
+}
+
+.button {
+  width: 80px;
+  justify-content: space-between;
+  display: flex;
+  padding: 2px 10px;
+  background-color: rgb(248, 129, 17);
+  border-radius: 20px;
+  position: absolute;
+  bottom: -6%;
+  left: 33%;
+}
+
+.Add {
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 1px;
+  color: white;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.Sub {
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 2px;
+  color: white;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.item-head {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.food-item {
+  font-weight: 600;
+}
+
+.price {
+  color: rgb(248, 129, 17);
+}
+
+.button > p {
+  color: white;
+}
+
+.background {
+  background-color: #121212;
+  /* opacity: 50%; */
+  width: 100%;
+}
