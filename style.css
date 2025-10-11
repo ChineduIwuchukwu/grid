@@ -80,39 +80,29 @@ span {
   font-size: 22px;
 }
 
-.cancel {
-  border: 1px solid #121212;
-  border-radius: 100%;
-  padding: 4px;
-  align-content: center;
-  height: 20%;
-}
-
-.cancel > P {
-  font-size: 14px;
-  font-weight: 700;
-}
-
 .confrim {
   width: 100%;
   border-radius: 32px;
-  padding: 10px 14px;
+  padding: 14px;
   border: transparent;
   color: #fff;
   font-weight: 600;
   background-color: rgb(248, 129, 17);
+  font-size: 1rem;
 }
 
+.active {
+  width: 200px;
+}
 .flow1 {
   display: flex;
   width: 90%;
   justify-content: space-between;
-  gap: 1rem;
   margin-top: 2rem;
 }
 
 .default-img {
-  width: 250px;
+  width: 200px;
   object-fit: contain;
   margin-bottom: 1rem;
   position: relative;
@@ -121,58 +111,61 @@ span {
 .default-img > img {
   width: 100%;
   border-radius: 4px;
+  height: 200px;
 }
 
 .active-img {
-  width: 250px;
+  width: 200px;
   object-fit: contain;
   margin-bottom: 1rem;
   position: relative;
 }
 
 .active-img > img {
+  object-fit: cover;
+  height: 200px;
   width: 100%;
   border-radius: 4px;
   border: 2px solid rgb(248, 129, 17);
 }
 
 .inactive {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   position: absolute;
-  bottom: -9%;
-  left: 32%;
+  bottom: -4%;
+  left: 20%;
   padding: 6px 10px;
   border-radius: 20px;
   border: 1px solid rgb(248, 129, 17);
   cursor: pointer;
+  font-size: 15px;
 }
 
 .button {
-  width: 80px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
   justify-content: space-between;
   display: flex;
-  padding: 2px 10px;
+  padding: 4px 8px;
   background-color: rgb(248, 129, 17);
   border-radius: 20px;
   position: absolute;
-  bottom: -6%;
-  left: 33%;
+  bottom: -5%;
+  left: 20%;
 }
 
 .Add {
   background-color: transparent;
-  border: 1px solid white;
-  padding: 1px;
-  color: white;
-  border-radius: 100%;
+  border: none;
   cursor: pointer;
 }
 
 .Sub {
   background-color: transparent;
-  border: 1px solid white;
-  padding: 2px;
-  color: white;
-  border-radius: 100%;
+  border: none;
   cursor: pointer;
 }
 
@@ -183,18 +176,10 @@ span {
 
 .food-item {
   font-weight: 600;
+  margin-bottom: 10px;
 }
 
 .price {
   color: rgb(248, 129, 17);
-}
-
-.button > p {
-  color: white;
-}
-
-.background {
-  background-color: #121212;
-  /* opacity: 50%; */
-  width: 100%;
+  font-weight: 700;
 }

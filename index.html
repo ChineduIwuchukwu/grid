@@ -3,159 +3,569 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GRID Pratice</title>
+    <title>Payment screen</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="body">
-      <div class="main">
-        <h2>Desserts</h2>
-        <div class="flow1">
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (257).png" alt="" />
-              <button class="inactive">Add to cart</button>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-          <div class="flowimg active">
-            <div class="active-img">
-              <img src="images/Screenshot (265).png" alt="" />
-              <div class="button">
-                <button class="Add">+</button>
-                <p>-</p>
-                <button class="Sub">-</button>
+    <div class="background">
+      <div class="body">
+        <div class="main">
+          <h2>Desserts</h2>
+          <div class="flow1">
+            <div class="flowimg">
+              <div class="default-img">
+                <img src="images/juicy-cheeseburger.jpg.webp" alt="" />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
               </div>
+              <p class="item-head">Fries</p>
+              <p class="food-item">Juicy Cheeseburger</p>
+              <p class="price">#300</p>
             </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
+            <div class="flowimg active">
+              <div class="active-img">
+                <img
+                  src="images/bowl-of-ice-cream-with-chocolate.jpg.webp"
+                  alt=""
+                />
+                <div class="button">
+                  <span class="Add">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M7.68005 5.12012H8.32005V10.8801H7.68005V5.12012Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 28 28"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M7 14H21"
+                        stroke="#FAFAFA"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  <span class="Sub">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <p class="item-head">Ice-cream</p>
+              <p class="food-item">Vanilla & chocolate</p>
+              <p class="price">#300</p>
+            </div>
+            <div class="flowimg">
+              <div class="default-img">
+                <img
+                  src="images/colorful-bowl-of-deliciousness-with-fried-egg.webp"
+                  alt=""
+                />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
+              </div>
+              <p class="item-head">Fried Eggs</p>
+              <p class="food-item">Bowl of fried-egg</p>
+              <p class="price">#300</p>
+            </div>
           </div>
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (275).png" alt="" />
-              <button class="inactive">Add to cart</button>
+          <div class="flow1">
+            <div class="flowimg">
+              <div class="default-img">
+                <img src="images/glass-of-hot-chocolate.jpg.webp" alt="" />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
+              </div>
+              <p class="item-head">Hot-Chocolate</p>
+              <p class="food-item">Glass of Hot Chocolate</p>
+              <p class="price">#300</p>
             </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
+            <div class="flowimg active">
+              <div class="active-img">
+                <img
+                  src="images/grilled-salmon-bowl-with-quinoa-and-colorful-veggies.webp"
+                  alt=""
+                />
+                <div class="button">
+                  <span class="Add">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M7.68005 5.12012H8.32005V10.8801H7.68005V5.12012Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 28 28"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M7 14H21"
+                        stroke="#FAFAFA"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  <span class="Sub">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <p class="item-head">Grilled-salmon</p>
+              <p class="food-item">Salmon, quinoa & veggies</p>
+              <p class="price">#300</p>
+            </div>
+            <div class="flowimg">
+              <div class="default-img">
+                <img src="images/pizza-salami.jpg.webp" alt="" />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
+              </div>
+              <p class="item-head">Pizza</p>
+              <p class="food-item">Pizza-salami</p>
+              <p class="price">#300</p>
+            </div>
+          </div>
+          <div class="flow1">
+            <div class="flowimg">
+              <div class="default-img">
+                <img src="images/pouring-honey-on-pancakes.jpg.webp" alt="" />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
+              </div>
+              <p class="item-head">Pancakes</p>
+              <p class="food-item">Honey on pancakes</p>
+              <p class="price">#300</p>
+            </div>
+            <div class="flowimg active">
+              <div class="active-img">
+                <img
+                  src="/images/refreshing-lemon-cheesecake-slice-with-mint-garnish.jpg.webp"
+                  alt=""
+                />
+                <div class="button">
+                  <span class="Add">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M7.68005 5.12012H8.32005V10.8801H7.68005V5.12012Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 28 28"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M7 14H21"
+                        stroke="#FAFAFA"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  <span class="Sub">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M8.00006 13.4401C4.99206 13.4401 2.56006 11.0081 2.56006 8.00006C2.56006 4.99206 4.99206 2.56006 8.00006 2.56006C11.0081 2.56006 13.4401 4.99206 13.4401 8.00006C13.4401 11.0081 11.0081 13.4401 8.00006 13.4401ZM8.00006 3.20006C5.34406 3.20006 3.20006 5.34406 3.20006 8.00006C3.20006 10.6561 5.34406 12.8001 8.00006 12.8001C10.6561 12.8001 12.8001 10.6561 12.8001 8.00006C12.8001 5.34406 10.6561 3.20006 8.00006 3.20006Z"
+                        fill="#FAFAFA"
+                      />
+                      <path
+                        d="M5.12 7.68018H10.88V8.32018H5.12V7.68018Z"
+                        fill="#FAFAFA"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+              <p class="item-head">Lemon-Cheesecake</p>
+              <p class="food-item">Lemon, mint & garnish</p>
+              <p class="price">#300</p>
+            </div>
+            <div class="flowimg">
+              <div class="default-img">
+                <img
+                  src="images/fresh-greens-tossed-in-a-vibrant-bowl.webp"
+                  alt=""
+                />
+                <button class="inactive">
+                  <span
+                    ><svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2168_641)">
+                        <path
+                          d="M16.25 18.333C16.5815 18.333 16.8994 18.2013 17.1338 17.9669C17.3683 17.7325 17.5 17.4145 17.5 17.083C17.5 16.7515 17.3683 16.4335 17.1338 16.1991C16.8994 15.9647 16.5815 15.833 16.25 15.833C15.9184 15.833 15.6005 15.9647 15.3661 16.1991C15.1317 16.4335 15 16.7515 15 17.083C15 17.4145 15.1317 17.7325 15.3661 17.9669C15.6005 18.2013 15.9184 18.333 16.25 18.333ZM7.91663 18.333C8.24815 18.333 8.56609 18.2013 8.80051 17.9669C9.03493 17.7325 9.16663 17.4145 9.16663 17.083C9.16663 16.7515 9.03493 16.4335 8.80051 16.1991C8.56609 15.9647 8.24815 15.833 7.91663 15.833C7.58511 15.833 7.26716 15.9647 7.03274 16.1991C6.79832 16.4335 6.66663 16.7515 6.66663 17.083C6.66663 17.4145 6.79832 17.7325 7.03274 17.9669C7.26716 18.2013 7.58511 18.333 7.91663 18.333Z"
+                          fill="black"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M4.16663 3.33317H18.3333L16.6666 12.4998M4.16663 3.33317L5.83329 12.4998H16.6666M4.16663 3.33317C4.02746 2.77734 3.33329 1.6665 1.66663 1.6665M16.6666 12.4998H4.35829C2.87163 12.4998 2.08329 13.1507 2.08329 14.1665C2.08329 15.1823 2.87163 15.8332 4.35829 15.8332H16.25"
+                          stroke="black"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2168_641">
+                          <rect width="20" height="20" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg> </span
+                  >Add to cart
+                </button>
+              </div>
+              <p class="item-head">Fresh-Greens</p>
+              <p class="food-item">Fresh-Greens in a bowl</p>
+              <p class="price">#300</p>
+            </div>
           </div>
         </div>
-        <div class="flow1">
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (257).png" alt="" />
-              <button class="inactive">Add to cart</button>
+        <div class="side">
+          <h3>Your cart (7)</h3>
+          <div class="items">
+            <div class="item">
+              <p>Amala wraps</p>
+              <span>
+                <p class="quantity">1x</p>
+                <p class="old-price">#150</p>
+                <p class="New-price">#130</p>
+              </span>
             </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-          <div class="flowimg active">
-            <div class="active-img">
-              <img src="images/Screenshot (257).png" alt="" />
-              <div class="button">
-                <button class="Add">+</button>
-                <p>-</p>
-                <button class="Sub">-</button>
-              </div>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (257).png" alt="" />
-              <button class="inactive">Add to cart</button>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-        </div>
-        <div class="flow1">
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (279).png" alt="" />
-              <button class="inactive">Add to cart</button>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-          <div class="flowimg active">
-            <div class="active-img">
-              <img src="images/Screenshot (281).png" alt="" />
-              <div class="button">
-                <button class="Add">+</button>
-                <p>-</p>
-                <button class="Sub">-</button>
-              </div>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-          <div class="flowimg">
-            <div class="default-img">
-              <img src="images/Screenshot (295).png" alt="" />
-              <button class="inactive">Add to cart</button>
-            </div>
-            <p class="item-head">swallow</p>
-            <p class="food-item">Amala Wrap</p>
-            <p class="price">#300</p>
-          </div>
-        </div>
-      </div>
-      <div class="side">
-        <h3>Your cart (7)</h3>
-        <div class="items">
-          <div class="item">
-            <p>Amala wraps</p>
-            <span>
-              <p class="quantity">1x</p>
-              <p class="old-price">#150</p>
-              <p class="New-price">#130</p>
+            <span class="cancel">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM15.59 7L12 10.59L8.41 7L7 8.41L10.59 12L7 15.59L8.41 17L12 13.41L15.59 17L17 15.59L13.41 12L17 8.41L15.59 7Z"
+                  fill="black"
+                />
+              </svg>
             </span>
           </div>
-          <div class="cancel">
-            <p>X</p>
-          </div>
-        </div>
-        <div class="items item2">
-          <div class="item">
-            <p>Goat meat</p>
-            <span>
-              <p class="quantity">6x</p>
-              <p class="old-price">#300</p>
-              <p class="New-price">#250</p>
+          <div class="items item2">
+            <div class="item">
+              <p>Goat meat</p>
+              <span>
+                <p class="quantity">6x</p>
+                <p class="old-price">#300</p>
+                <p class="New-price">#250</p>
+              </span>
+            </div>
+            <span class="cancel">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM15.59 7L12 10.59L8.41 7L7 8.41L10.59 12L7 15.59L8.41 17L12 13.41L15.59 17L17 15.59L13.41 12L17 8.41L15.59 7Z"
+                  fill="black"
+                />
+              </svg>
             </span>
           </div>
-          <div class="cancel">
-            <p>X</p>
-          </div>
-        </div>
-        <div class="items item3">
-          <div class="item">
-            <p>Rice portion</p>
-            <span>
-              <p class="quantity">5x</p>
-              <p class="old-price">#260</p>
-              <p class="New-price">#200</p>
+          <div class="items item3">
+            <div class="item">
+              <p>Rice portion</p>
+              <span>
+                <p class="quantity">5x</p>
+                <p class="old-price">#260</p>
+                <p class="New-price">#200</p>
+              </span>
+            </div>
+            <span class="cancel">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.47 2 2 6.47 2 12C2 17.53 6.47 22 12 22C17.53 22 22 17.53 22 12C22 6.47 17.53 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20ZM15.59 7L12 10.59L8.41 7L7 8.41L10.59 12L7 15.59L8.41 17L12 13.41L15.59 17L17 15.59L13.41 12L17 8.41L15.59 7Z"
+                  fill="black"
+                />
+              </svg>
             </span>
           </div>
-          <div class="cancel">
-            <p>X</p>
+          <div class="subtotal">
+            <p>Total Order</p>
+            <h4>#2,000.00</h4>
           </div>
+          <button class="confrim">Confirm Order</button>
         </div>
-        <div class="subtotal">
-          <p>Total Order</p>
-          <h4>#2,000.00</h4>
-        </div>
-        <button class="confrim">Confirm Order</button>
       </div>
     </div>
   </body>
